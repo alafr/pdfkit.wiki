@@ -1,1 +1,1 @@
-Welcome to the pdfkit wiki!
+# [How to install and build a PDFKit branch](https://github.com/alafr/pdfkit/wiki/How-to-install-and-build-a-PDFKit-branch)
