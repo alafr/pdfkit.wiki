@@ -1,12 +1,21 @@
-1. Install NodeJS from https://nodejs.org/en/download/
-2. Open command line (Windows+R) and run the following (replace USERNAME and BRANCHNAME):
+1. Install NodeJS from https://nodejs.org/en/download/.
 
-        npm install browserify coffeeify brfs https://github.com/USERNAME/pdfkit/tarball/BRANCHNAME
-        node_modules\.bin\browserify --standalone PDFDocument --transform coffeeify --extension .coffee node_modules\pdfkit\lib\document.coffee > PdfKit.js
+2. Open command line (Windows+R).
 
-3. If you want to build the normal version of PDFKit you can run instead:
+3. Install dependencies with NodeJS: 
 
-        npm install browserify coffeeify brfs pdfkit
-        node_modules\.bin\browserify --standalone PDFDocument --transform coffeeify --extension .coffee node_modules\pdfkit\lib\document.coffee > PdfKit.js
+        npm install browserify coffeeify brfs
 
-4. Usually the compiled file can be found at C:\Users\user\PdfKit.js
+4. - You can install the latest version from the official repository:
+
+            npm install pdfkit
+
+   - Or you can use a specific Github branch: (replace USERNAME and BRANCHNAME)
+
+            npm install https://github.com/USERNAME/pdfkit/tarball/BRANCHNAME
+
+6. Compile PDFKit into a single javascript file with Browserify:
+
+        node_modules\.bin\browserify --standalone PDFDocument --transform coffeeify --extension .coffee node_modules\pdfkit\lib\document.coffee > pdfkit.js
+
+7. Usually the compiled file can be found at C:\Users\user\pdfkit.js
