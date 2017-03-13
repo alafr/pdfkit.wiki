@@ -8,7 +8,7 @@
 
 4. - You can install the latest version from the official repository:
 
-            npm install pdfkit
+            npm install https://github.com/devongovett/pdfkit/tarball/master
 
    - Or you can use a specific Github branch: (replace USERNAME and BRANCHNAME)
 
